@@ -5,11 +5,11 @@ go 1.26.11
 require (
 	github.com/SherClockHolmes/webpush-go v1.4.0
 	github.com/concrnt/concrnt v1.7.7
-	github.com/cosmos/cosmos-sdk v0.55.1
+	github.com/cosmos/cosmos-sdk v0.55.2
 	github.com/cosmos/go-bip39 v1.0.0
 	github.com/go-yaml/yaml v2.1.0+incompatible
 	github.com/google/uuid v1.6.0
-	github.com/redis/go-redis/v9 v9.24.0
+	github.com/redis/go-redis/v9 v9.24.1
 	github.com/spf13/cobra v1.10.2
 	gorm.io/driver/postgres v1.6.3
 	gorm.io/gorm v1.31.2
